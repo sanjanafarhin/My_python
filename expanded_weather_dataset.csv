@@ -1,0 +1,101 @@
+﻿date,day,month,year,weekday,temperature,temperature_category,windspeed,windspeed_category,humidity,pressure,visibility,event,source
+15/12/2026,15,12,2026,Tuesday,18,moderate,6,moderate,64,1003,4.5,sunny,original row; added metrics are synthetic
+16/12/2027,16,12,2027,Thursday,16,cool,7,moderate,75,1020,3.3,rain,original row; added metrics are synthetic
+17/12/2028,17,12,2028,Sunday,17,cool,8,moderate,79,1026,3.2,rain,original row; added metrics are synthetic
+18/12/2029,18,12,2029,Tuesday,16,cool,6,moderate,60,1023,9.5,rain,original row; added metrics are synthetic
+19/12/2030,19,12,2030,Thursday,16,cool,2,low,91,1021,5.5,rain,original row; added metrics are synthetic
+20/12/2031,20,12,2031,Saturday,16,cool,4,low,82,1016,5.1,rain,original row; added metrics are synthetic
+21/12/2032,21,12,2032,Tuesday,17,cool,2,low,47,1001,7.8,sunny,original row; added metrics are synthetic
+22/12/2033,22,12,2033,Thursday,20,moderate,3,low,75,1022,6.4,sunny,original row; added metrics are synthetic
+23/12/2034,23,12,2034,Saturday,23,moderate,5,low,79,1004,9.5,sunny,original row; added metrics are synthetic
+24/12/2034,24,12,2034,Sunday,15,cool,12,high,61,1025,7.6,sunny,synthetic
+25/12/2034,25,12,2034,Monday,18,moderate,2,low,79,1021,8.3,cloudy,synthetic
+26/12/2034,26,12,2034,Tuesday,24,moderate,2,low,65,1005,9.4,rain,synthetic
+27/12/2034,27,12,2034,Wednesday,29,warm,10,moderate,68,1008,3.8,cloudy,synthetic
+28/12/2034,28,12,2034,Thursday,15,cool,9,moderate,87,1023,7.1,sunny,synthetic
+29/12/2034,29,12,2034,Friday,17,cool,12,high,39,1029,9.1,sunny,synthetic
+30/12/2034,30,12,2034,Saturday,27,warm,12,high,57,1009,2.4,sunny,synthetic
+31/12/2034,31,12,2034,Sunday,24,moderate,3,low,91,1020,9.7,rain,synthetic
+01/01/2035,1,1,2035,Monday,22,moderate,5,low,39,1009,3.5,sunny,synthetic
+02/01/2035,2,1,2035,Tuesday,23,moderate,2,low,55,999,7.4,rain,synthetic
+03/01/2035,3,1,2035,Wednesday,32,warm,7,moderate,73,1018,4.5,cloudy,synthetic
+04/01/2035,4,1,2035,Thursday,29,warm,13,high,86,1005,4.3,cloudy,synthetic
+05/01/2035,5,1,2035,Friday,18,moderate,11,high,85,998,2.1,sunny,synthetic
+06/01/2035,6,1,2035,Saturday,29,warm,12,high,63,1018,8.2,rain,synthetic
+07/01/2035,7,1,2035,Sunday,25,moderate,7,moderate,37,995,2.9,rain,synthetic
+08/01/2035,8,1,2035,Monday,22,moderate,11,high,87,1013,8.1,rain,synthetic
+09/01/2035,9,1,2035,Tuesday,25,moderate,10,moderate,40,1012,4.4,rain,synthetic
+10/01/2035,10,1,2035,Wednesday,26,warm,1,low,94,998,5.3,sunny,synthetic
+11/01/2035,11,1,2035,Thursday,33,warm,13,high,85,992,4.3,sunny,synthetic
+12/01/2035,12,1,2035,Friday,32,warm,5,low,42,1012,8.3,rain,synthetic
+13/01/2035,13,1,2035,Saturday,33,warm,10,moderate,60,1023,3.3,sunny,synthetic
+14/01/2035,14,1,2035,Sunday,20,moderate,1,low,82,1019,5.7,sunny,synthetic
+15/01/2035,15,1,2035,Monday,28,warm,3,low,92,996,7.6,rain,synthetic
+16/01/2035,16,1,2035,Tuesday,23,moderate,7,moderate,49,1002,7.0,sunny,synthetic
+17/01/2035,17,1,2035,Wednesday,26,warm,6,moderate,55,994,9.7,sunny,synthetic
+18/01/2035,18,1,2035,Thursday,21,moderate,14,high,62,1000,9.8,rain,synthetic
+19/01/2035,19,1,2035,Friday,19,moderate,12,high,83,1008,4.2,rain,synthetic
+20/01/2035,20,1,2035,Saturday,15,cool,2,low,42,1008,3.6,cloudy,synthetic
+21/01/2035,21,1,2035,Sunday,28,warm,5,low,68,997,8.9,rain,synthetic
+22/01/2035,22,1,2035,Monday,14,cool,12,high,75,1007,7.0,rain,synthetic
+23/01/2035,23,1,2035,Tuesday,16,cool,9,moderate,73,993,5.3,rain,synthetic
+24/01/2035,24,1,2035,Wednesday,29,warm,1,low,46,1003,3.2,rain,synthetic
+25/01/2035,25,1,2035,Thursday,27,warm,2,low,83,996,9.4,rain,synthetic
+26/01/2035,26,1,2035,Friday,33,warm,9,moderate,72,1014,2.2,sunny,synthetic
+27/01/2035,27,1,2035,Saturday,17,cool,15,high,63,1022,2.7,rain,synthetic
+28/01/2035,28,1,2035,Sunday,19,moderate,8,moderate,61,1028,6.6,rain,synthetic
+29/01/2035,29,1,2035,Monday,24,moderate,8,moderate,93,1003,6.2,sunny,synthetic
+30/01/2035,30,1,2035,Tuesday,30,warm,7,moderate,57,1023,9.2,sunny,synthetic
+31/01/2035,31,1,2035,Wednesday,24,moderate,3,low,54,994,7.4,rain,synthetic
+01/02/2035,1,2,2035,Thursday,16,cool,5,low,79,1019,8.1,rain,synthetic
+02/02/2035,2,2,2035,Friday,20,moderate,2,low,94,999,2.3,cloudy,synthetic
+03/02/2035,3,2,2035,Saturday,16,cool,9,moderate,53,1024,8.5,sunny,synthetic
+04/02/2035,4,2,2035,Sunday,33,warm,5,low,73,1001,6.1,cloudy,synthetic
+05/02/2035,5,2,2035,Monday,32,warm,4,low,46,996,2.4,cloudy,synthetic
+06/02/2035,6,2,2035,Tuesday,19,moderate,7,moderate,44,1026,8.0,cloudy,synthetic
+07/02/2035,7,2,2035,Wednesday,30,warm,14,high,42,1011,4.5,cloudy,synthetic
+08/02/2035,8,2,2035,Thursday,14,cool,12,high,60,1005,2.8,rain,synthetic
+09/02/2035,9,2,2035,Friday,28,warm,12,high,35,1028,3.9,sunny,synthetic
+10/02/2035,10,2,2035,Saturday,14,cool,2,low,89,996,3.4,cloudy,synthetic
+11/02/2035,11,2,2035,Sunday,21,moderate,9,moderate,37,998,4.5,cloudy,synthetic
+12/02/2035,12,2,2035,Monday,33,warm,12,high,65,1010,3.2,cloudy,synthetic
+13/02/2035,13,2,2035,Tuesday,32,warm,1,low,52,995,7.4,sunny,synthetic
+14/02/2035,14,2,2035,Wednesday,33,warm,2,low,91,1018,6.6,rain,synthetic
+15/02/2035,15,2,2035,Thursday,22,moderate,3,low,36,1019,7.9,cloudy,synthetic
+16/02/2035,16,2,2035,Friday,30,warm,2,low,69,1028,5.2,sunny,synthetic
+17/02/2035,17,2,2035,Saturday,33,warm,5,low,66,1017,9.6,rain,synthetic
+18/02/2035,18,2,2035,Sunday,24,moderate,5,low,65,991,6.4,cloudy,synthetic
+19/02/2035,19,2,2035,Monday,16,cool,10,moderate,79,995,5.4,sunny,synthetic
+20/02/2035,20,2,2035,Tuesday,14,cool,15,high,46,1028,8.4,rain,synthetic
+21/02/2035,21,2,2035,Wednesday,22,moderate,8,moderate,86,990,2.9,cloudy,synthetic
+22/02/2035,22,2,2035,Thursday,19,moderate,13,high,63,999,6.2,cloudy,synthetic
+23/02/2035,23,2,2035,Friday,29,warm,10,moderate,80,1014,5.3,cloudy,synthetic
+24/02/2035,24,2,2035,Saturday,16,cool,6,moderate,41,1016,8.9,sunny,synthetic
+25/02/2035,25,2,2035,Sunday,19,moderate,7,moderate,51,999,8.0,sunny,synthetic
+26/02/2035,26,2,2035,Monday,30,warm,13,high,88,992,6.8,sunny,synthetic
+27/02/2035,27,2,2035,Tuesday,21,moderate,3,low,54,1002,3.2,cloudy,synthetic
+28/02/2035,28,2,2035,Wednesday,32,warm,14,high,44,1001,3.2,sunny,synthetic
+01/03/2035,1,3,2035,Thursday,23,moderate,2,low,78,992,3.4,sunny,synthetic
+02/03/2035,2,3,2035,Friday,30,warm,1,low,66,1017,5.1,rain,synthetic
+03/03/2035,3,3,2035,Saturday,30,warm,5,low,79,1025,8.8,rain,synthetic
+04/03/2035,4,3,2035,Sunday,24,moderate,1,low,89,999,4.0,sunny,synthetic
+05/03/2035,5,3,2035,Monday,26,warm,9,moderate,52,992,5.0,sunny,synthetic
+06/03/2035,6,3,2035,Tuesday,32,warm,8,moderate,40,1024,2.4,sunny,synthetic
+07/03/2035,7,3,2035,Wednesday,22,moderate,14,high,86,1024,9.2,sunny,synthetic
+08/03/2035,8,3,2035,Thursday,18,moderate,15,high,70,1021,7.1,cloudy,synthetic
+09/03/2035,9,3,2035,Friday,26,warm,12,high,85,1011,6.1,sunny,synthetic
+10/03/2035,10,3,2035,Saturday,33,warm,13,high,82,1005,7.1,rain,synthetic
+11/03/2035,11,3,2035,Sunday,18,moderate,4,low,61,1009,5.3,sunny,synthetic
+12/03/2035,12,3,2035,Monday,26,warm,4,low,65,1005,4.6,sunny,synthetic
+13/03/2035,13,3,2035,Tuesday,22,moderate,6,moderate,49,1002,9.6,rain,synthetic
+14/03/2035,14,3,2035,Wednesday,27,warm,14,high,81,1003,6.3,rain,synthetic
+15/03/2035,15,3,2035,Thursday,33,warm,13,high,47,1022,6.3,rain,synthetic
+16/03/2035,16,3,2035,Friday,29,warm,10,moderate,45,1020,3.6,sunny,synthetic
+17/03/2035,17,3,2035,Saturday,25,moderate,11,high,91,995,6.9,cloudy,synthetic
+18/03/2035,18,3,2035,Sunday,26,warm,2,low,70,993,9.5,rain,synthetic
+19/03/2035,19,3,2035,Monday,28,warm,3,low,45,1022,6.7,cloudy,synthetic
+20/03/2035,20,3,2035,Tuesday,22,moderate,12,high,91,1028,4.0,cloudy,synthetic
+21/03/2035,21,3,2035,Wednesday,28,warm,9,moderate,66,1015,3.4,sunny,synthetic
+22/03/2035,22,3,2035,Thursday,16,cool,9,moderate,64,1009,6.2,rain,synthetic
+23/03/2035,23,3,2035,Friday,28,warm,12,high,66,1010,6.8,cloudy,synthetic
+24/03/2035,24,3,2035,Saturday,16,cool,14,high,82,994,2.7,sunny,synthetic
