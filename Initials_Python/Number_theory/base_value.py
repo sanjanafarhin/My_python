@@ -1,0 +1,6 @@
+print("BINARY TO DEC: ",int('010101',2))
+print("hex TO DEC: ",int('01C1B1',16))
+print("Oct TO DEC: ",int('64',8))
+print("DEC TO BINARY: ",bin(15))
+print("DEC TO OCT: ",oct(15))
+print("DEC TO HEX: ",hex(150000))
