@@ -1,0 +1,11 @@
+,Car_ID,Brand,Model,Year,Fuel_Type,Transmission,Engine_CC,Price_BDT
+0,1,Toyota,,2022.0,Petrol,Automatic,1800.0,1450000
+1,2,Honda,Civic,2021.0,,Automatic,1500.0,1650000
+2,3,Suzuki,Swift,,Petrol,Manual,1200.0,950000
+3,4,Hyundai,Elantra,2020.0,Petrol,Automatic,1600.0,1250000
+4,5,Nissan,X-Trail,2019.0,,Automatic,2000.0,1750000
+5,6,Mitsubishi,Lancer,2018.0,Petrol,Manual,1500.0,850000
+6,7,Kia,Sportage,2022.0,Petrol,Automatic,2000.0,2100000
+7,8,Mazda,Axela,2020.0,Petrol,,1500.0,1350000
+8,9,BMW,3 Series,2019.0,,,2000.0,3200000
+9,10,Tesla,Model 3,,Electric,Automatic,,3800000
