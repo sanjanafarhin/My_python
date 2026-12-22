@@ -1,3 +1,14 @@
+# class parents:
+#     def __init__(self,a,b,c):
+#         self.a=a;
+#         self.b=b;
+#         self.c=c;
+# class child(parents):
+#     def __init__(self,a,b,c,d,e):
+#         super().__init__(a,b,c)
+#         self.d=d;
+#         self.e=e;
+
 class grandparents:
     def __init__(self,a,b):
         self.a=90;

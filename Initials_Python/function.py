@@ -11,22 +11,22 @@
 # if __name__ == "__main__" :
 #     customaise_main()
 
-# def factorial(n):
-#     fact=1;
-#     for i in range(1,n+1):
-#         fact=fact*i
+"""def factorial(n):
+    fact=1;
+    for i in range(1,n+1):
+        fact=fact*i
         
-#     return fact;
+    return fact;
 
-# def main():
-#     number=int (input("number: "))
-#     Factorial=factorial(number)
-#     print("Factorial: ", Factorial)
+def main():
+    number=int (input("number: "))
+    Factorial=factorial(number)
+    print("Factorial: ", Factorial)
     
-# if __name__ == "__main__":
-#      main()
+if __name__ == "__main__":
+     main()"""
      
-def salary_counter(balance,days):
+"""def salary_counter(balance,days):
     salary=balance*days
     return salary;
 
@@ -38,5 +38,5 @@ def main():
     print(f"{name} gets {salary} tk in the working period") 
 
 if __name__ == "__main__":
-    main()    
+    main() """   
              

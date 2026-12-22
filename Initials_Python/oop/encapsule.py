@@ -1,4 +1,5 @@
-"""class private_class:
+"""
+class private_class:
     def __init__(self,variable_1):
         self.__variable_1=variable_1
         
@@ -6,7 +7,12 @@
         self.__variable_1=var    
         
     def get_variable(self):
-        return  self.__variable_1   """
+        return  self.__variable_1  
+        
+        //call methord like : self.method()
+        //access to instance : self.instance_variable_name
+        
+        """
         
 class election :
     def __init__(self,name,age):    

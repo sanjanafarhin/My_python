@@ -1,6 +1,6 @@
 """ class class_name :
     
-    constractor 
+    constractor :
     def __init__ (parameter1,parameter2):
         self.variable_1=variable_1
         self.variable_2=variable_2 --> self = this

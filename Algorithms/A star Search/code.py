@@ -1,71 +1,62 @@
 import heapq
 
-graph = {
-    'A': {'B': 1, 'C': 4},
-    'B': {'A': 1, 'C': 2, 'D': 6},
-    'C': {'A': 4, 'B': 2, 'D': 3},
-    'D': {'B': 6, 'C': 3}
+Graph={
+    'A':{'B':10,'C':12,'D':5},
+    'B':{'A':10,'E':11},
+    'C':{'A':12,'D':6,'E':11,'F':8},
+    'D':{'A':5,'C':6,'F':14},
+    'E':{'B':11,'C':11},
+    'F':{'C':8,'D':14}
 }
 
+heuristic={'A':10,'B':15,'C':5,'D':5,'E':10,'F':0}
 
-heuristic = {
-    'A': 6,
-    'B': 5,
-    'C': 3,
-    'D': 0
-}
-
-
-def A_star(Start,Goal,graph):
-    queue=[] #creating priority queue
-    parents={} #tracking parents
-    G_Cost={} #tracking path cummiliative cost
+def A_star(Start,goal,Graph):
+    parent={}
+    pq=[]
+    heapq.heappush(pq,(heuristic[Start],Start))
+    Goal_cost={}
     
-    #initial the path cost as infinite
-    for node in graph:
-        G_Cost[node]=float("inf")
+    for node in Graph:
+        Goal_cost[node]=float("inf")
+    Goal_cost[Start]=0
     
-    heapq.heappush(queue,(heuristic[Start],Start))        
-    G_Cost[Start]=0 
-    
-    while queue:
+    while pq:
+        F,current_node=heapq.heappop(pq)
         
-        f,current=heapq.heappop(queue)
+        #when we found the goalwe will trace the path
+        if current_node==goal:
+            Final_path=[]
+            
+            #using while as we don't know where the path
+            while current_node in parent:
+                Final_path.append(current_node)
+                current_node=parent[current_node]
+             
+            #start as the path is started with 
+            Final_path.append(Start)    
+            Final_path.reverse()
+            return Final_path,Goal_cost[goal]
         
-        #if we finally found the Goal 
-        if current==Goal:
+        #if current node is not goal , it will check another neightbouring node one by one
+        for expanded_node in Graph[current_node]:
             
-            path=[current]
+            weight=Graph[current_node][expanded_node]
             
-            while current in parents:
-                current=parents[current]
-                path.append(current)   
+            new=Goal_cost[current_node]+weight 
+            
+            if new < Goal_cost[expanded_node]:
+                Goal_cost[expanded_node]=new
+                parent[expanded_node]=current_node 
+                F=new+heuristic[expanded_node]
                 
-            path.reverse()
-            return path,G_Cost[Goal]     
-        
-        #if we don't find the goal and node will expand
-        
-        for neightbour in graph[current]: #tracking neight node and keep in the queue
-            
-            weight=graph[current][neightbour]
-            
-            new=G_Cost[current]+weight 
-            
-            if new < G_Cost[neightbour]:
-                
-                f=new+heuristic[neightbour]
-                parents[neightbour]=current
-                G_Cost[neightbour]=new
-                
-                heapq.heappush(queue,(f,neightbour))
-    return None,float('inf')
+                heapq.heappush(pq,(F,expanded_node))
+    return None,float("inf")
 
-Start='A'
-Goal='D'
+Start='A' 
+Goal='F'
 
-final_path,Final_Cost=A_star(Start,Goal,graph)
+Path,Cost=A_star(Start,Goal,Graph)
 
-print("shortest path: ",final_path)
-print("Final Cost : ",Final_Cost)            
-        
+print("Path :",Path);
+print("Cost : ",Cost);            
